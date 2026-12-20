@@ -1,4 +1,16 @@
 {
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "folder": "dinosaurs",
+      "version": 1,
+      "zip": "dinosaurs-1.zip",
+      "sha256": "15f842bd43721ae25a26e7a09f6bd1ca7e34d2d70d972d481df780c0b84cb43f",
+      "size": 2091680,
+      "title": "Dinosaurs",
+      "icon": "\ud83e\udd96",
+      "color": "FFC8E6C9",
+      "cover": "dinosaurs-trex-03-l2"
+    }
+  ]
 }
