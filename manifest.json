@@ -11,6 +11,17 @@
       "icon": "\ud83e\udd96",
       "color": "FFC8E6C9",
       "cover": "dinosaurs-trex-03-l2"
+    },
+    {
+      "folder": "food",
+      "version": 2,
+      "zip": "food-2.zip",
+      "sha256": "49bd963be77cbc9bd8bcf81dde785ee79a1fc22c4aa425abf73ec8040616b01e",
+      "size": 1848356,
+      "title": "Food",
+      "icon": "\ud83c\udf4e",
+      "color": "FFFFD0D0",
+      "cover": "food-apple-03-l2"
     }
   ]
 }
