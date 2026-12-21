@@ -44,6 +44,17 @@
       "icon": "\ud83c\udf4e",
       "color": "FFFFD0D0",
       "cover": "food-apple-03-l2"
+    },
+    {
+      "folder": "vehicles",
+      "version": 1,
+      "zip": "vehicles-1.zip",
+      "sha256": "bfb99ace970278e0b8144fff936c24f09483c9be185007c6c9e8b1c9d684fcc4",
+      "size": 455511,
+      "title": "Vehicles",
+      "icon": "\ud83d\ude97",
+      "color": "FFB8EBE0",
+      "cover": "vehicles-firetruck-03-l2"
     }
   ]
 }
