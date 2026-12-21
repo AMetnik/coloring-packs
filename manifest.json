@@ -2,6 +2,17 @@
   "version": 1,
   "packs": [
     {
+      "folder": "animals",
+      "version": 1,
+      "zip": "animals-1.zip",
+      "sha256": "b9313080263460bd93ce234b5be1800ba706277c3d7be83d9ae125552d858f35",
+      "size": 363244,
+      "title": "Animals",
+      "icon": "\ud83d\udc3e",
+      "color": "FFFFD9A8",
+      "cover": "animals-elephant-02-l1"
+    },
+    {
       "folder": "dinosaurs",
       "version": 1,
       "zip": "dinosaurs-1.zip",
