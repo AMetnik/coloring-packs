@@ -3,10 +3,10 @@
   "packs": [
     {
       "folder": "animals",
-      "version": 4,
-      "zip": "animals-4.zip",
-      "sha256": "435111cbbe0d52e6327bd208ba4ea4372900fd23c0f5e34a96b76c25876d20e7",
-      "size": 897830,
+      "version": 5,
+      "zip": "animals-5.zip",
+      "sha256": "17fefa1617dfbdceddfe9c7f055f8cbe50146d8b7b3a088f26de1a02008cbbf4",
+      "size": 1391505,
       "title": "Animals",
       "icon": "\ud83d\udc3e",
       "color": "FFFFD9A8",
