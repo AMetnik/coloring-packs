@@ -13,6 +13,17 @@
       "cover": "animals-elephant-02-l1"
     },
     {
+      "folder": "christmas",
+      "version": 1,
+      "zip": "christmas-1.zip",
+      "sha256": "91bb656a7b1d6c0bfe300d6f06895d05545eb167225e5b039eff1548cea14e73",
+      "size": 405754,
+      "title": "Christmas",
+      "icon": "\ud83c\udf84",
+      "color": "FFC6E8C9",
+      "cover": "christmas-tree-03-l2"
+    },
+    {
       "folder": "dinosaurs",
       "version": 1,
       "zip": "dinosaurs-1.zip",
